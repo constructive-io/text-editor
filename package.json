@@ -21,7 +21,7 @@
     "@constructive-io/ui": "^0.17.2",
     "@constructive-workspace/core": "github:constructive-io/constructive-workspace-starter#7de76cc2cc51b2560e8b43a8ef6d50434f6770c9&path:/packages/workspace",
     "@constructive-workspace/chrome": "github:constructive-io/constructive-workspace-starter#7de76cc2cc51b2560e8b43a8ef6d50434f6770c9&path:/packages/workspace-chrome",
-    "@constructive-workspace/plugin-drafts": "github:constructive-io/constructive-workspace-plugins#7be2702a0dd5cde039f6f82fb3e1cbdad36f8057&path:/plugins/drafts",
+    "@constructive-workspace/plugin-drafts": "github:constructive-io/constructive-workspace-plugins#9345b366299bf2de87d28843f3b759bd78bd7e8d&path:/plugins/drafts",
     "@constructive-workspace/plugin-inference": "github:constructive-io/constructive-workspace-plugins#29b6a4796311694577b4a788f152c3400b6096cb&path:/plugins/inference",
     "@constructive-workspace/plugin-pi-chat": "github:constructive-io/constructive-workspace-plugins#29b6a4796311694577b4a788f152c3400b6096cb&path:/plugins/pi-chat",
     "@constructive-workspace/text-review": "github:constructive-io/constructive-workspace-plugins#29b6a4796311694577b4a788f152c3400b6096cb&path:/packages/text-review",

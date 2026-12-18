@@ -3,6 +3,11 @@ import { join } from "node:path";
 import type { IncomingMessage, ServerResponse } from "node:http";
 import type { Plugin } from "vite";
 import { createDraftsNode } from "@constructive-workspace/plugin-drafts/node";
+import { loadPiRuntime } from "@constructive-workspace/plugin-pi-chat/node";
+
+// Vite closes its configuration module runner after evaluating this module.
+// Finish the SDK's dynamic import now, not later from an HTTP request.
+const runtime = await loadPiRuntime();
 
 export function draftsDevServer(): Plugin {
   return {
@@ -10,6 +15,7 @@ export function draftsDevServer(): Plugin {
     apply: "serve",
     configureServer(server) {
       const service = createDraftsNode({
+        runtime,
         authPath:
           process.env.DRAFTS_AUTH_PATH ??
           join(homedir(), ".config/constructive-workspace/drafts/auth.json"),

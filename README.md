@@ -40,8 +40,9 @@ This small app is derived from the MIT-licensed
 It composes the Drafts panes, document store, inference adapter and tool-free Pi
 harness from
 [Workspace Plugins](https://github.com/constructive-io/constructive-workspace-plugins),
-with prose review components upstream in
-[Blocks](https://github.com/constructive-io/blocks/pull/87).
+with prose review in its separate `@constructive-workspace/text-review` package.
+That package owns `diff` and imports Blocks primitives; domain-specific review
+dependencies are not added to the shared UI library.
 No editor logic is copied here. Git dependencies pin exact revisions; global
 overrides keep every plugin on a single Workspace core and chrome instance.
 Vite's runner config loader is intentional: it transforms the source-distributed

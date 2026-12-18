@@ -2,7 +2,9 @@
 
 This repository composes Constructive Workspace. The reusable editor panes,
 document store and proposal adapter live in constructive-workspace-plugins;
-shared prose review components live in Blocks. Fix those at their source, then
+shared prose review components live in its separate text-review package, which
+owns diff and composes Blocks primitives. Do not add domain-specific review
+dependencies to the shared Blocks UI library. Fix those at their source, then
 update the pinned Git dependency here. Do not copy them into this application.
 
 Keep core and chrome on the same starter revision and preserve the global core

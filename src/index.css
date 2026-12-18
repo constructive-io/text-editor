@@ -54,9 +54,9 @@
   --card-foreground: oklch(0.226 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.226 0 0);
-  --primary: oklch(0.6869 0.1758 245.843);
-  /* Ink keeps small action labels legible on Constructive's bright brand blue. */
-  --primary-foreground: oklch(0.226 0 0);
+  /* A deeper shade of Constructive blue supports white action labels. */
+  --primary: oklch(0.55 0.15 245.843);
+  --primary-foreground: oklch(1 0 0);
   --secondary: oklch(0.289 0 0);
   --secondary-foreground: oklch(1 0 0);
   --muted: oklch(0.97 0 0);
@@ -101,8 +101,8 @@
   --card-foreground: oklch(0.946 0 0);
   --popover: oklch(0.26 0 0);
   --popover-foreground: oklch(0.946 0 0);
-  --primary: oklch(0.6869 0.1758 245.843);
-  --primary-foreground: oklch(0.226 0 0);
+  --primary: oklch(0.55 0.15 245.843);
+  --primary-foreground: oklch(1 0 0);
   --secondary: oklch(0.301 0 0);
   --secondary-foreground: oklch(0.946 0 0);
   --muted: oklch(0.26 0 0);
@@ -152,7 +152,7 @@
   color-scheme: dark;
 }
 
-/* Bright brand blue remains the fill/accent; small blue text uses ink. */
+/* Blue text has its own contrast-aware shade in each appearance. */
 .drafts-workspace .text-primary {
   color: var(--info-foreground);
 }

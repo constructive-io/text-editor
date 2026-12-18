@@ -9,7 +9,7 @@ overrides:
   '@constructive-workspace/chrome': github:constructive-io/constructive-workspace-starter#7de76cc2cc51b2560e8b43a8ef6d50434f6770c9&path:/packages/workspace-chrome
   '@constructive-workspace/plugin-inference': github:constructive-io/constructive-workspace-plugins#29b6a4796311694577b4a788f152c3400b6096cb&path:/plugins/inference
   '@constructive-workspace/plugin-pi-chat': github:constructive-io/constructive-workspace-plugins#29b6a4796311694577b4a788f152c3400b6096cb&path:/plugins/pi-chat
-  '@constructive-workspace/text-review': github:constructive-io/constructive-workspace-plugins#a03034a62d8bc3a7a44623be9ce8645352b35c8c&path:/packages/text-review
+  '@constructive-workspace/text-review': github:constructive-io/constructive-workspace-plugins#9aa3d8ff46334349e04d58130c7c455253a5eaaf&path:/packages/text-review
 
 importers:
 
@@ -25,8 +25,8 @@ importers:
         specifier: github:constructive-io/constructive-workspace-starter#7de76cc2cc51b2560e8b43a8ef6d50434f6770c9&path:/packages/workspace
         version: https://codeload.github.com/constructive-io/constructive-workspace-starter/tar.gz/7de76cc2cc51b2560e8b43a8ef6d50434f6770c9#path:/packages/workspace(react@19.3.1)
       '@constructive-workspace/plugin-drafts':
-        specifier: github:constructive-io/constructive-workspace-plugins#a03034a62d8bc3a7a44623be9ce8645352b35c8c&path:/plugins/drafts
-        version: https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/a03034a62d8bc3a7a44623be9ce8645352b35c8c#path:/plugins/drafts(bc4ed455eb0130af936c5de9d99fbff5)
+        specifier: github:constructive-io/constructive-workspace-plugins#9aa3d8ff46334349e04d58130c7c455253a5eaaf&path:/plugins/drafts
+        version: https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/9aa3d8ff46334349e04d58130c7c455253a5eaaf#path:/plugins/drafts(bc4ed455eb0130af936c5de9d99fbff5)
       '@constructive-workspace/plugin-inference':
         specifier: github:constructive-io/constructive-workspace-plugins#29b6a4796311694577b4a788f152c3400b6096cb&path:/plugins/inference
         version: https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/29b6a4796311694577b4a788f152c3400b6096cb#path:/plugins/inference(3c38d4ea5306999ca29ff6fabe01b51b)
@@ -34,8 +34,8 @@ importers:
         specifier: github:constructive-io/constructive-workspace-plugins#29b6a4796311694577b4a788f152c3400b6096cb&path:/plugins/pi-chat
         version: https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/29b6a4796311694577b4a788f152c3400b6096cb#path:/plugins/pi-chat(4e605b1dc9e5c871a34c17a1a0ee713e)
       '@constructive-workspace/text-review':
-        specifier: github:constructive-io/constructive-workspace-plugins#a03034a62d8bc3a7a44623be9ce8645352b35c8c&path:/packages/text-review
-        version: https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/a03034a62d8bc3a7a44623be9ce8645352b35c8c#path:/packages/text-review(@constructive-io/ui@0.17.2(9c29069b356666bbc48f7db02421c3c1))(react@19.3.1)
+        specifier: github:constructive-io/constructive-workspace-plugins#9aa3d8ff46334349e04d58130c7c455253a5eaaf&path:/packages/text-review
+        version: https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/9aa3d8ff46334349e04d58130c7c455253a5eaaf#path:/packages/text-review(@constructive-io/ui@0.17.2(9c29069b356666bbc48f7db02421c3c1))(react@19.3.1)
       react:
         specifier: ^19.2.6
         version: 19.3.1
@@ -458,8 +458,8 @@ packages:
       react:
         optional: true
 
-  '@constructive-workspace/plugin-drafts@https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/a03034a62d8bc3a7a44623be9ce8645352b35c8c#path:/plugins/drafts':
-    resolution: {path: /plugins/drafts, tarball: https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/a03034a62d8bc3a7a44623be9ce8645352b35c8c}
+  '@constructive-workspace/plugin-drafts@https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/9aa3d8ff46334349e04d58130c7c455253a5eaaf#path:/plugins/drafts':
+    resolution: {path: /plugins/drafts, tarball: https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/9aa3d8ff46334349e04d58130c7c455253a5eaaf}
     version: 0.0.0
     peerDependencies:
       '@constructive-workspace/chrome': '*'
@@ -483,8 +483,8 @@ packages:
       '@constructive-workspace/core': '*'
       react: ^19.0.0
 
-  '@constructive-workspace/text-review@https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/a03034a62d8bc3a7a44623be9ce8645352b35c8c#path:/packages/text-review':
-    resolution: {path: /packages/text-review, tarball: https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/a03034a62d8bc3a7a44623be9ce8645352b35c8c}
+  '@constructive-workspace/text-review@https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/9aa3d8ff46334349e04d58130c7c455253a5eaaf#path:/packages/text-review':
+    resolution: {path: /packages/text-review, tarball: https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/9aa3d8ff46334349e04d58130c7c455253a5eaaf}
     version: 0.0.0
     peerDependencies:
       '@constructive-io/ui': ^0.17.2
@@ -4465,7 +4465,7 @@ snapshots:
     optionalDependencies:
       react: 19.3.1
 
-  '@constructive-workspace/plugin-drafts@https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/a03034a62d8bc3a7a44623be9ce8645352b35c8c#path:/plugins/drafts(bc4ed455eb0130af936c5de9d99fbff5)':
+  '@constructive-workspace/plugin-drafts@https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/9aa3d8ff46334349e04d58130c7c455253a5eaaf#path:/plugins/drafts(bc4ed455eb0130af936c5de9d99fbff5)':
     dependencies:
       '@codemirror/commands': 6.11.2
       '@codemirror/lang-markdown': 6.5.3
@@ -4476,7 +4476,7 @@ snapshots:
       '@constructive-workspace/core': https://codeload.github.com/constructive-io/constructive-workspace-starter/tar.gz/7de76cc2cc51b2560e8b43a8ef6d50434f6770c9#path:/packages/workspace(react@19.3.1)
       '@constructive-workspace/plugin-inference': https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/29b6a4796311694577b4a788f152c3400b6096cb#path:/plugins/inference(3c38d4ea5306999ca29ff6fabe01b51b)
       '@constructive-workspace/plugin-pi-chat': https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/29b6a4796311694577b4a788f152c3400b6096cb#path:/plugins/pi-chat(4e605b1dc9e5c871a34c17a1a0ee713e)
-      '@constructive-workspace/text-review': https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/a03034a62d8bc3a7a44623be9ce8645352b35c8c#path:/packages/text-review(@constructive-io/ui@0.17.2(9c29069b356666bbc48f7db02421c3c1))(react@19.3.1)
+      '@constructive-workspace/text-review': https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/9aa3d8ff46334349e04d58130c7c455253a5eaaf#path:/packages/text-review(@constructive-io/ui@0.17.2(9c29069b356666bbc48f7db02421c3c1))(react@19.3.1)
       lucide-react: 0.577.0(react@19.3.1)
       motion: 13.5.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
@@ -4598,7 +4598,7 @@ snapshots:
       - ws
       - zod
 
-  '@constructive-workspace/text-review@https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/a03034a62d8bc3a7a44623be9ce8645352b35c8c#path:/packages/text-review(@constructive-io/ui@0.17.2(9c29069b356666bbc48f7db02421c3c1))(react@19.3.1)':
+  '@constructive-workspace/text-review@https://codeload.github.com/constructive-io/constructive-workspace-plugins/tar.gz/9aa3d8ff46334349e04d58130c7c455253a5eaaf#path:/packages/text-review(@constructive-io/ui@0.17.2(9c29069b356666bbc48f7db02421c3c1))(react@19.3.1)':
     dependencies:
       '@constructive-io/ui': 0.17.2(9c29069b356666bbc48f7db02421c3c1)
       diff: 8.0.2

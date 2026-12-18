@@ -1,8 +1,8 @@
 overrides:
   "@constructive-workspace/core": "github:constructive-io/constructive-workspace-starter#7de76cc2cc51b2560e8b43a8ef6d50434f6770c9&path:/packages/workspace"
   "@constructive-workspace/chrome": "github:constructive-io/constructive-workspace-starter#7de76cc2cc51b2560e8b43a8ef6d50434f6770c9&path:/packages/workspace-chrome"
-  "@constructive-workspace/plugin-inference": "github:constructive-io/constructive-workspace-plugins#ff4c16c9c5fbf61ae4749a0c88eedddc0d7dbd27&path:/plugins/inference"
-  "@constructive-workspace/plugin-pi-chat": "github:constructive-io/constructive-workspace-plugins#ff4c16c9c5fbf61ae4749a0c88eedddc0d7dbd27&path:/plugins/pi-chat"
+  "@constructive-workspace/plugin-inference": "github:constructive-io/constructive-workspace-plugins#ef739f0b9b932441858b3882d250c79fee4493ad&path:/plugins/inference"
+  "@constructive-workspace/plugin-pi-chat": "github:constructive-io/constructive-workspace-plugins#ef739f0b9b932441858b3882d250c79fee4493ad&path:/plugins/pi-chat"
 
 minimumReleaseAge: 2880
 minimumReleaseAgeExclude:

@@ -54,9 +54,9 @@
   --card-foreground: oklch(0.226 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.226 0 0);
-  --primary: oklch(0.6869 0.1758 245.843);
-  /* Ink keeps small action labels legible on Constructive's bright brand blue. */
-  --primary-foreground: oklch(0.226 0 0);
+  /* A deeper shade of Constructive blue supports white action labels. */
+  --primary: oklch(0.55 0.15 245.843);
+  --primary-foreground: oklch(1 0 0);
   --secondary: oklch(0.289 0 0);
   --secondary-foreground: oklch(1 0 0);
   --muted: oklch(0.97 0 0);
@@ -68,9 +68,9 @@
   --destructive: oklch(0.626 0.193 23.03);
   --border: oklch(0.94 0 0);
   --input: oklch(0.916 0 0);
-  --ring: oklch(0.6869 0.1758 245.843 / 0.4);
+  --ring: oklch(0.5 0.15 250);
   --info: oklch(0.6869 0.1758 245.843);
-  --info-foreground: oklch(0.5558 0.1622 252.195);
+  --info-foreground: oklch(0.5 0.15 250);
 
   --sidebar: oklch(0.976 0 0);
   --sidebar-foreground: oklch(0.36 0 0);
@@ -101,8 +101,8 @@
   --card-foreground: oklch(0.946 0 0);
   --popover: oklch(0.26 0 0);
   --popover-foreground: oklch(0.946 0 0);
-  --primary: oklch(0.6869 0.1758 245.843);
-  --primary-foreground: oklch(0.226 0 0);
+  --primary: oklch(0.55 0.15 245.843);
+  --primary-foreground: oklch(1 0 0);
   --secondary: oklch(0.301 0 0);
   --secondary-foreground: oklch(0.946 0 0);
   --muted: oklch(0.26 0 0);
@@ -114,7 +114,7 @@
   --destructive: oklch(0.626 0.193 23.03);
   --border: oklch(0.285 0 0);
   --input: oklch(0.321 0 0);
-  --ring: oklch(0.6869 0.1758 245.843 / 0.4);
+  --ring: oklch(0.764 0.126 249.46);
   --info: oklch(0.6869 0.1758 245.843);
   --info-foreground: oklch(0.764 0.126 249.46);
 
@@ -152,32 +152,29 @@
   color-scheme: dark;
 }
 
-/* Resize without rebuilding panes: retain review decisions, version choices
-   and unfinished prompts. A fresh compact session still uses the tab layout. */
-@media (max-width: 960px) {
-  .drafts-workspace
-    [data-workspace-node="content"]:has(> [data-workspace-split="row"]) {
-    overflow-y: auto;
-  }
+/* Blue text has its own contrast-aware shade in each appearance. */
+.drafts-workspace .text-primary {
+  color: var(--info-foreground);
+}
 
-  .drafts-workspace
-    [data-workspace-node="content"]
-    > [data-workspace-split="row"] {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr);
-    grid-auto-rows: minmax(24rem, calc(100dvh - 7rem));
-    flex: 0 0 auto !important;
-  }
+/* Blocks intentionally softens its default ring; writing controls need a
+   solid indicator in both appearances, including the scrolling pane strip. */
+.drafts-workspace [data-slot="button"]:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+  box-shadow: none;
+}
 
-  .drafts-workspace
-    [data-workspace-node="content"]
-    > [data-workspace-split="row"]
-    > :is(
-      [data-workspace-node="drafts-editor"],
-      [data-workspace-node="drafts-compare"],
-      :has([data-workspace-node="drafts-editor"]),
-      :has([data-workspace-node="drafts-compare"])
-    ) {
-    order: -1;
-  }
+.drafts-workspace .cm-editor:has(.cm-content:focus-visible) {
+  outline: 2px solid var(--ring);
+  outline-offset: -2px;
+  border-radius: 0.5rem;
+}
+
+.drafts-workspace [data-slot="text-diff"] {
+  font-size: 15px;
+}
+
+.drafts-workspace [data-slot="text-diff"] .leading-8 {
+  line-height: 1.9;
 }

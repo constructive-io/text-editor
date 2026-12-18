@@ -39,24 +39,8 @@ const store = createWorkspaceStore({
       : undefined,
   },
 });
-function adaptLayout() {
-  const current = store.getState().layoutName;
-  const layouts: Record<string, string> = compactWindow.matches
-    ? {
-        "drafts.write": "drafts.compact",
-        "drafts.review": "drafts.compactReview",
-      }
-    : {
-        "drafts.compact": "drafts.write",
-        "drafts.compactReview": "drafts.review",
-      };
-  const next = current && layouts[current];
-  if (next) store.run("workspace.layout", { name: next });
-}
-compactWindow.addEventListener("change", adaptLayout);
 if (import.meta.hot)
   import.meta.hot.dispose(() => {
-    compactWindow.removeEventListener("change", adaptLayout);
     service.documents.dispose();
   });
 createRoot(document.getElementById("root")!).render(
@@ -66,7 +50,7 @@ createRoot(document.getElementById("root")!).render(
         <WorkspaceDrawerProvider>
           <Workspace
             store={store}
-            className="h-full flex-col bg-muted/60 p-2 font-sans text-foreground sm:p-5 [&_[data-workspace-node=content]]:overflow-hidden [&_[data-workspace-node=content]]:rounded-3xl [&_[data-workspace-node=content]]:bg-card [&_[data-workspace-node=content]]:p-2 [&_[data-workspace-node=content]]:shadow-lg [&_[data-workspace-node=content]_[data-workspace-split]]:gap-3"
+            className="drafts-workspace h-full flex-col bg-muted/60 p-2 font-sans text-foreground sm:p-5 [&_[data-workspace-node=content]]:overflow-hidden [&_[data-workspace-node=content]]:rounded-3xl [&_[data-workspace-node=content]]:bg-card [&_[data-workspace-node=content]]:p-2 [&_[data-workspace-node=content]]:shadow-lg [&_[data-workspace-node=content]_[data-workspace-split]]:gap-3"
           />
         </WorkspaceDrawerProvider>
       </WorkspaceProvider>

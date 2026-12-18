@@ -27,12 +27,11 @@ document.documentElement.classList.toggle(
     : matchMedia("(prefers-color-scheme: dark)").matches,
 );
 const service = createBrowserDrafts();
+const compactWindow = matchMedia("(max-width: 960px)");
 const store = createWorkspaceStore({
   extensions: [chrome, inference, drafts, draftsAppChrome],
   frame: "drafts.app",
-  layout: matchMedia("(max-width: 960px)").matches
-    ? "drafts.compact"
-    : "drafts.write",
+  layout: compactWindow.matches ? "drafts.compact" : "drafts.write",
   services: {
     drafts: service,
     inference: import.meta.env.DEV
@@ -40,7 +39,26 @@ const store = createWorkspaceStore({
       : undefined,
   },
 });
-if (import.meta.hot) import.meta.hot.dispose(() => service.documents.dispose());
+function adaptLayout() {
+  const current = store.getState().layoutName;
+  const layouts: Record<string, string> = compactWindow.matches
+    ? {
+        "drafts.write": "drafts.compact",
+        "drafts.review": "drafts.compactReview",
+      }
+    : {
+        "drafts.compact": "drafts.write",
+        "drafts.compactReview": "drafts.review",
+      };
+  const next = current && layouts[current];
+  if (next) store.run("workspace.layout", { name: next });
+}
+compactWindow.addEventListener("change", adaptLayout);
+if (import.meta.hot)
+  import.meta.hot.dispose(() => {
+    compactWindow.removeEventListener("change", adaptLayout);
+    service.documents.dispose();
+  });
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <TooltipProvider delay={350}>
